@@ -1,0 +1,24 @@
+{
+    "name": "hide-ip",
+    "version": "1.0.0",
+    "description": "Mask IPv4 and IPv6 addresses with custom masking levels and characters.",
+    "license": "ISC",
+    "author": "_redgold__",
+    "type": "commonjs",
+    "main": "index.js",
+    "homepage": "https://github.com/IMJNMHTODRLA/hide-ip",
+    "repository": {
+        "type": "git",
+        "url": "http://github.com/IMJNMHTODRLA/hide-ip.git"
+    },
+    "keywords": [
+        "ip",
+        "addresses",
+        "mask",
+        "ipv4",
+        "ipv6",
+        "privacy",
+        "security",
+        "anonymize"
+    ]
+}
